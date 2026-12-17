@@ -1,0 +1,57 @@
+
+<!DOCTYPE html>
+<html lang="mn">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport"
+        content="width=device-width, initial-scale=1">
+
+  <title>Миний 3D загвар</title>
+
+  <script type="module"
+    src="https://ajax.googleapis.com/ajax/libs/model-viewer/4.0.0/model-viewer.min.js">
+  </script>
+
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #f4f4f4;
+    }
+
+    h2 {
+      text-align: center;
+      padding: 12px;
+    }
+
+    model-viewer {
+      width: 100%;
+      height: 85vh;
+      background: #eeeeee;
+    }
+  </style>
+</head>
+
+<body>
+
+  <h2>3D загварын танилцуулга</h2>
+
+  <model-viewer
+    src="model.glb"
+    alt="3D building model"
+    camera-controls
+    auto-rotate
+    ar
+    ar-modes="webxr scene-viewer quick-look"
+    ar-scale="auto"
+    shadow-intensity="1"
+    exposure="1">
+
+    <button slot="ar-button">
+      AR - Бодит орчинд харах
+    </button>
+
+  </model-viewer>
+
+</body>
+</html>
